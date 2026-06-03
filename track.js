@@ -33,8 +33,52 @@ let completedTasks = 0;
 // }
 
 
+// addBtn.addEventListener("click", addTask);
 
-addBtn.addEventListener("click", addTask);
+// // Function to addTask
+// function addTask () {
+    
+//     const taskText = input.value;
+
+//     if (taskText === "") return;
+
+//     const li = document.createElement("button");
+//     li.textContent = taskText;
+
+
+//     // Delete button
+//     const deleteBtn = document.createElement("button");
+//     deleteBtn.textContent = "Delete";
+
+//     deleteBtn.addEventListener("click", () => {
+//         li.remove();
+//         totalTasks--;
+//         totalDisplay.textContent = totalTasks;
+//     });
+
+
+//     // Completed Task
+//     const completeBtn = document.createElement("button");
+//     completeBtn.textContent = "Complete";
+
+//     completeBtn.addEventListener("click", () => {
+//         li.style.textDecoration = "line-through";
+//         completedTasks++;
+//         completedDisplay.textContent = completedTasks;
+//     });
+
+//     li.appendChild(deleteBtn);
+//     li.appendChild(completeBtn);
+
+//     taskList.appendChild(li);
+
+//     totalTasks++;
+//     totalDispaly.textContent = totalTasks;
+
+//     input.value = "";
+
+// }
+
 
 // Function to addTask 
 function addTask () {
